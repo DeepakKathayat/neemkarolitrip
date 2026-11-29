@@ -842,3 +842,12 @@ html.fx-gl .brand::before{content:"";position:absolute;left:0;top:50%;width:30px
 .res-more[open] > summary::after{transform:rotate(-135deg)}
 .res-more > .breakdown,.res-more > .days{margin:0 16px 14px}
 @media (prefers-reduced-motion: reduce){.res-more > summary::after{transition:none}}
+
+/* Photo gallery (own photos, Nov 2026) */
+.gallery{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.gallery figure{flex:0 0 86%;margin:0;scroll-snap-align:start}
+.gallery img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;background:var(--line)}
+.gallery figcaption{margin-top:8px;font-size:.95rem;color:var(--muted)}
+.gallery:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:14px}
+.gallery-note{font-size:.85rem;color:var(--muted);margin:4px 0 0}
+@media (min-width:900px){.gallery{display:grid;grid-template-columns:1fr 1fr;overflow:visible;gap:22px}.gallery figure{flex:none}}
