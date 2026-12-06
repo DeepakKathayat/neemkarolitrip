@@ -82,3 +82,4 @@ The homepage uses design option A, "Bright devotional": cream pages, saffron and
 - **LIVE line** in the banner rotates only rules that are not marked Past.
 - **"Ask us" button** (floating on wide screens, a bottom bar with "Plan my trip" on phones) goes to the enquiry form, which opens email until `WA_NUMBER` is set in `app.js`, then WhatsApp.
 - **Menu:** wide screens show six main links and a "More" button for the rest (links with `class="xtra"` hide there); phones scroll all links and keep the "All" button.
+- **Banner video:** `video/kainchi-dham-temple-960.mp4` (phones) and `-1280.mp4` (wider screens), a 6-second silent loop cut from our own clip. `app.js` (part 11c) starts it only when the visitor hasn't turned on reduced motion or data saving, fades it in over the photo, shows a "Pause video" button and pauses it when the banner scrolls off screen. Visitors who don't get the video see the photo.

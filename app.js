@@ -1795,6 +1795,29 @@ try {
 } catch (e) { if (window.console) console.error('nkt part 11b', e); }
 });
 
+/* ===== part 11c: banner video (our own clip), only when motion and data are welcome ===== */
+NKT_PARTS.push(function () {
+try {
+  var v = document.querySelector(".hero-video"), btn = document.querySelector(".hero-vbtn");
+  if (!v) return;
+  var conn = navigator.connection || {};
+  var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (calm || conn.saveData || /(^|-)2g$/.test(conn.effectiveType || "")) { v.remove(); return; }
+  [].forEach.call(v.querySelectorAll("source[data-src]"), function (src) { src.src = src.getAttribute("data-src"); });
+  v.load();
+  v.addEventListener("playing", function () { v.classList.add("on"); if (btn) btn.hidden = false; });
+  var p = v.play(); if (p && p.catch) p.catch(function () {});
+  if (btn) btn.addEventListener("click", function () {
+    if (v.paused) { v.play(); btn.setAttribute("aria-pressed", "false"); }
+    else { v.pause(); btn.setAttribute("aria-pressed", "true"); }
+  });
+  /* save battery: pause while the banner is off screen */
+  if ("IntersectionObserver" in window) new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (btn && btn.getAttribute("aria-pressed") === "true") return; if (e.isIntersecting) { var q = v.play(); if (q && q.catch) q.catch(function(){}); } else v.pause(); });
+  }).observe(v);
+} catch (e) { if (window.console) console.error('nkt part 11c', e); }
+});
+
 /* ===== part 12: live weather (only when the visitor taps the button) ===== */
 NKT_PARTS.push(function () {
 try {

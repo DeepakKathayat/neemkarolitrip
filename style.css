@@ -1038,3 +1038,10 @@ footer ul.social a:hover{background:var(--gold);color:#2A1712}
   .hero-photo .hero-img{left:auto;width:62%}
   .hero-photo::after{background:linear-gradient(90deg,#2E0D07 0%,#2E0D07 38%,rgba(46,13,7,.82) 47%,rgba(46,13,7,.2) 64%,rgba(46,13,7,0) 80%)}
 }
+/* banner video (fades in over the photo once it plays) */
+.hero-photo .hero-video{opacity:0;transition:opacity .8s ease;object-position:50% 50%}
+.hero-photo .hero-video.on{opacity:1}
+.hero-vbtn{position:absolute;right:16px;top:16px;z-index:3;font:inherit;font-size:.82rem;font-weight:600;color:#FFFFFF;background:rgba(0,0,0,.38);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;min-height:36px;cursor:pointer}
+.hero-vbtn:hover{background:rgba(0,0,0,.55)}
+.hero-vbtn .vb-play,.hero-vbtn[aria-pressed="true"] .vb-pause{display:none}
+.hero-vbtn[aria-pressed="true"] .vb-play{display:inline}
