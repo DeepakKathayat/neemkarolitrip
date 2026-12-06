@@ -803,7 +803,7 @@ try {
   function startTicker(){
     if (!liveText) return;
     clearInterval(tick);
-    var list = $$('#status li > strong > span[lang="' + L() + '"]').map(function(s){ return s.textContent.trim(); });
+    var list = $$('#status li:not(.is-past) > strong > span[lang="' + L() + '"]').map(function(s){ return s.textContent.trim(); });
     idx = 0;
     if (list[0]) liveText.textContent = list[0];
     if (reduce || list.length < 2) return;
@@ -1425,7 +1425,7 @@ try {
   }
 
   /* --- 2. interactive diya particles (canvas) --- */
-  if (calm || conn.saveData || !window.requestAnimationFrame) return;
+  if (calm || conn.saveData || !window.requestAnimationFrame || hero.classList.contains("hero-photo")) return;
   var cv = document.createElement("canvas"), ctx = cv.getContext && cv.getContext("2d");
   if (!ctx) return;
   cv.className = "diya-fx"; cv.setAttribute("aria-hidden", "true");
@@ -1669,7 +1669,7 @@ try {
    set FX_DEFAULT = false to disable for all. Never loads with reduced motion, Data Saver, 2G, or a very low-end phone.
    ================================================================ */
 (function(){
-  var FX_DEFAULT = true;
+  var FX_DEFAULT = false; /* off since the photo banner (Dec 2026); the effects were made for the drawn night sky */
   var q = location.search, v = null;
   try {
     if (/[?&]fx=1\b/.test(q)) localStorage.setItem("nkt-fx", "on");
@@ -1776,6 +1776,23 @@ try {
   }
 })();
 } catch (e) { if (window.console) console.error('nkt part 11', e); }
+});
+
+/* ===== part 11b: "last checked" date in the top strip and trust band, read from the rules list ===== */
+NKT_PARTS.push(function () {
+try {
+  var st = document.querySelector(".status[data-checked]");
+  var m = st && /^(\d{4})-(\d{2})-(\d{2})$/.exec(st.getAttribute("data-checked"));
+  if (m) {
+    var d = +m[3], mo = +m[2] - 1, y = m[1];
+    var EN = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+    var HI = ["जनवरी","फ़रवरी","मार्च","अप्रैल","मई","जून","जुलाई","अगस्त","सितंबर","अक्टूबर","नवंबर","दिसंबर"];
+    [].forEach.call(document.querySelectorAll(".js-checked"), function(el){
+      var f = el.getAttribute("data-lang-fmt");
+      el.textContent = f === "hi" ? d + " " + HI[mo] + " " + y : f === "en-long" ? d + " " + EN[mo] + " " + y : d + " " + EN[mo].slice(0, 3) + " " + y;
+    });
+  }
+} catch (e) { if (window.console) console.error('nkt part 11b', e); }
 });
 
 /* ===== part 12: live weather (only when the visitor taps the button) ===== */

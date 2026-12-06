@@ -70,3 +70,15 @@ A small WebGL layer: night-sky glow behind the hero headline, light along the he
 - Hindi titles and descriptions are `title_hi` / `desc_hi` in `tools/guide_content.py`.
 - The homepage stays one bilingual page; when a visitor switches it to Hindi, links to guides point at the `/hi/` versions (app.js `setLang`).
 - `tools/news-shell.tmpl` is a bilingual page shell written by build-guides.py for `tools/build-news.py`. Run build-guides.py first.
+
+## Homepage design A (December 2026)
+
+The homepage uses design option A, "Bright devotional": cream pages, saffron and temple-red accents, maroon bands and a full-width banner with our own temple photo. All of it is the last block of `style.css` ("DESIGN A"); the older pine rules above it still supply the dark theme.
+
+- **Light by default.** The small script at the top of `index.html` sets `data-theme="light"` unless a visitor picked dark with the moon button.
+- **Banner photo:** `photos/kainchi-dham-temple-view-*.webp`, set in the `.hero-photo` block of `index.html` (and its `preload` link in the head). To change it, replace both file names. The WebGL light effects (`fx.js`) are off (`FX_DEFAULT = false`) because they were made for the old drawn night sky.
+- **Quick facts card** under the banner: keep "Registration" in step with the Latest rules list.
+- **"Last checked" dates** in the top strip and the trust band fill in from `data-checked` on the rules list, so only that attribute (and the visible "Last checked" line) needs changing each week.
+- **LIVE line** in the banner rotates only rules that are not marked Past.
+- **"Ask us" button** (floating on wide screens, a bottom bar with "Plan my trip" on phones) goes to the enquiry form, which opens email until `WA_NUMBER` is set in `app.js`, then WhatsApp.
+- **Menu:** wide screens show six main links and a "More" button for the rest (links with `class="xtra"` hide there); phones scroll all links and keep the "All" button.
