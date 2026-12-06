@@ -1045,3 +1045,5 @@ footer ul.social a:hover{background:var(--gold);color:#2A1712}
 .hero-vbtn:hover{background:rgba(0,0,0,.55)}
 .hero-vbtn .vb-play,.hero-vbtn[aria-pressed="true"] .vb-pause{display:none}
 .hero-vbtn[aria-pressed="true"] .vb-play{display:inline}
+/* gallery: one wide photo across the top on bigger screens */
+@media (min-width:900px){.gallery .g-wide{grid-column:1 / -1}.gallery .g-wide img{aspect-ratio:7/3;height:auto;object-fit:cover}}
