@@ -174,7 +174,8 @@ def build(pg):
     </div>
     <h2>%(src_h)s</h2>
     <ul>%(srcs)s</ul>
-    <p><a href="/">%(back)s</a> · <a href="/privacy.html">%(privacy)s</a><button type="button" class="linkbtn" data-consent-open>%(consent_btn)s</button></p>
+    <p>%(contact)s <a href="mailto:neemkarolitrip@gmail.com">neemkarolitrip@gmail.com</a></p>
+    <p><a href="/">%(back)s</a> · <a href="%(about_href)s">%(about)s</a> · <a href="/privacy.html">%(privacy)s</a><button type="button" class="linkbtn" data-consent-open>%(consent_btn)s</button></p>
     <p>© 2026 neemkarolitrip.com</p>
   </div>
 </footer>
@@ -223,6 +224,8 @@ def build(pg):
         cta1=sp("Plan my trip", "मेरी ट्रिप प्लान करें"), cta2=sp("See latest rules", "ताज़ा नियम देखें"),
         secs="\n\n".join(secs), faq=faq, more=more_html, disclaimer=only(disclaimer),
         src_h=sp("Sources", "स्रोत"), srcs=srcs, back=sp("← Back to the Kainchi Dham guide", "← कैंची धाम गाइड पर वापस जाएँ"),
+        contact=sp("Contact us:", "संपर्क करें:"), about=sp("About us", "हमारे बारे में"),
+        about_href=("/hi/about-neem-karoli-trip.html" if MODE == "hi" else "/about-neem-karoli-trip.html"),
         privacy=sp("Privacy Policy", "गोपनीयता नीति"), consent_btn=sp("Analytics choice", "एनालिटिक्स की पसंद"), consent=only(consent))
 
 BOTH_JS = '''  function setLang(l){
