@@ -562,8 +562,8 @@ PAGES.append(dict(
     title="About Neem Karoli Trip and Contact | Neem Karoli Trip",
     desc="Neem Karoli Trip is an independent Hindi and English guide to Kainchi Dham. How we check facts, how the site is paid for, and how to contact us.",
     h1=("About Neem Karoli Trip", "नीम करोली ट्रिप के बारे में"),
-    intro=("Neem Karoli Trip is an independent guide for devotees and families planning a visit to Kainchi Dham, the Neem Karoli Baba ashram near Bhowali in Uttarakhand. Everything on the site is in Hindi and English, and we write it ourselves.",
-           "नीम करोली ट्रिप उत्तराखंड में भवाली के पास नीम करोली बाबा के आश्रम कैंची धाम की यात्रा प्लान करने वाले श्रद्धालुओं और परिवारों के लिए एक स्वतंत्र गाइड है। साइट पर सब कुछ हिंदी और अंग्रेज़ी में है, और इसे हम खुद लिखते हैं।"),
+    intro=("Neem Karoli Trip is an independent guide for devotees and families planning a visit to Kainchi Dham, the Neem Karoli Baba ashram near Bhowali in Uttarakhand. Neem Karoli Trip is run by Deepak Singh. Everything on the site is in Hindi and English, and we write it ourselves.",
+           "नीम करोली ट्रिप उत्तराखंड में भवाली के पास नीम करोली बाबा के आश्रम कैंची धाम की यात्रा प्लान करने वाले श्रद्धालुओं और परिवारों के लिए एक स्वतंत्र गाइड है। नीम करोली ट्रिप को दीपक सिंह चलाते हैं। साइट पर सब कुछ हिंदी और अंग्रेज़ी में है, और इसे हम खुद लिखते हैं।"),
     quick=[
         ("<b>Contact:</b> <a href=\"mailto:neemkarolitrip@gmail.com\">neemkarolitrip@gmail.com</a>",
          "<b>संपर्क:</b> <a href=\"mailto:neemkarolitrip@gmail.com\">neemkarolitrip@gmail.com</a>"),
