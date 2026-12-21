@@ -104,8 +104,44 @@
   </url>
   <url>
     <loc>https://neemkarolitrip.com/news.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://neemkarolitrip.com/where-to-stay-near-kainchi-dham.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neemkarolitrip.com/where-to-stay-near-kainchi-dham.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://neemkarolitrip.com/hi/where-to-stay-near-kainchi-dham.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neemkarolitrip.com/where-to-stay-near-kainchi-dham.html"/>
+  </url>
+  <url>
+    <loc>https://neemkarolitrip.com/hi/where-to-stay-near-kainchi-dham.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neemkarolitrip.com/where-to-stay-near-kainchi-dham.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://neemkarolitrip.com/hi/where-to-stay-near-kainchi-dham.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neemkarolitrip.com/where-to-stay-near-kainchi-dham.html"/>
+  </url>
+  <url>
+    <loc>https://neemkarolitrip.com/about-neem-karoli-trip.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neemkarolitrip.com/about-neem-karoli-trip.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://neemkarolitrip.com/hi/about-neem-karoli-trip.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neemkarolitrip.com/about-neem-karoli-trip.html"/>
+  </url>
+  <url>
+    <loc>https://neemkarolitrip.com/hi/about-neem-karoli-trip.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://neemkarolitrip.com/about-neem-karoli-trip.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://neemkarolitrip.com/hi/about-neem-karoli-trip.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neemkarolitrip.com/about-neem-karoli-trip.html"/>
   </url>
 </urlset>

@@ -12,6 +12,8 @@ NAMES = {
     "kainchi-dham-timings": ("Temple timings and etiquette", "मंदिर का समय और नियम"),
     "nainital-kathgodam-to-kainchi-dham": ("Nainital and Kathgodam to Kainchi Dham", "नैनीताल और काठगोदाम से कैंची धाम"),
     "kainchi-dham-for-elderly-and-families": ("Kainchi Dham with elderly parents and family", "बुज़ुर्ग माता-पिता और परिवार के साथ कैंची धाम"),
+    "where-to-stay-near-kainchi-dham": ("Where to stay near Kainchi Dham", "कैंची धाम के पास कहाँ ठहरें"),
+    "about-neem-karoli-trip": ("About Neem Karoli Trip and contact", "नीम करोली ट्रिप के बारे में और संपर्क"),
 }
 
 PAGES = []
@@ -466,5 +468,135 @@ PAGES.append(dict(
         ("Saanjh Stays – Kainchi Dham visit guide (local guide, not official)", "https://saanjhstays.com/kainchi-dham-visit-guide/"),
         ("Amar Ujala – queue from 4 AM, 4 Oct 2026", "https://www.amarujala.com/uttarakhand/nainital/surge-of-faith-at-kainchi-dham-queues-for-darshan-since-morning-2026-10-04"),
         ("Public Services Map – CHC Bhowali", "https://www.publicservicesmap.in/hospitals/centre/chc-bhowali-nainital-uttarakhand-hosp5g07202"),
+    ],
+))
+
+
+# ---------------------------------------------------------------- WHERE TO STAY
+PAGES.append(dict(
+    slug="where-to-stay-near-kainchi-dham",
+    title_hi="कैंची धाम के पास कहाँ ठहरें: भवाली, भीमताल, नैनीताल (2026) | नीम करोली ट्रिप",
+    desc_hi="कैंची धाम के पास ठहरने की जगहें: कैंची रोड, भवाली, भीमताल और नैनीताल की दूरी, कमरों के मोटे दाम, बुकिंग के सुझाव और रेट लिस्ट का नियम।",
+    updated=(("20 December 2026", "20 दिसंबर 2026"), "2026-12-20"),
+    title="Where to Stay Near Kainchi Dham: Bhowali, Bhimtal, Nainital (2026) | Neem Karoli Trip",
+    desc="Where to stay near Kainchi Dham: Kainchi road, Bhowali, Bhimtal and Nainital compared by distance, rough room prices, booking tips and the rate-list rule.",
+    h1=("Where to stay near Kainchi Dham", "कैंची धाम के पास कहाँ ठहरें"),
+    intro=("The ashram does not generally host the public overnight, so most visitors book a room in a nearby town. Here is how the four main areas compare, what a room roughly costs, and how to book without stress.",
+           "आश्रम में आम तौर पर जनता के रात रुकने की व्यवस्था नहीं होती, इसलिए ज़्यादातर लोग पास के किसी कस्बे में कमरा बुक करते हैं। यहाँ चारों मुख्य जगहों की तुलना है, कमरे का मोटा खर्च है, और बिना परेशानी बुकिंग के सुझाव हैं।"),
+    quick=[
+        ("<b>Closest:</b> a handful of hotels and homestays on the Kainchi road, then Bhowali, 9 km from the temple.",
+         "<b>सबसे पास:</b> कैंची रोड पर कुछ होटल और होमस्टे, फिर भवाली, जो मंदिर से 9 किमी दूर है।"),
+        ("<b>Most choice:</b> Nainital, 17 km away, at every price. Bhimtal, about 20 km, is quieter and good for families.",
+         "<b>सबसे ज़्यादा विकल्प:</b> नैनीताल, 17 किमी दूर, हर बजट में। भीमताल, लगभग 20 किमी, शांत है और परिवारों के लिए अच्छा है।"),
+        ("<b>Rough prices per night:</b> budget ₹1,500–2,500, comfortable ₹2,500–5,000, premium ₹6,000+. Weekends and festivals cost more.",
+         "<b>प्रति रात मोटे दाम:</b> किफ़ायती ₹1,500–2,500, आरामदायक ₹2,500–5,000, प्रीमियम ₹6,000+। वीकेंड और त्योहारों पर ज़्यादा।"),
+        ("<b>Book before you leave home.</b> The administration has asked visitors to do this, because people hunting for rooms add to the jams.",
+         "<b>घर से निकलने से पहले बुकिंग करें।</b> प्रशासन ने यही अपील की है, क्योंकि कमरे ढूँढते लोग जाम बढ़ाते हैं।"),
+    ],
+    sections=[
+        ("The four areas compared", "चारों जगहों की तुलना",
+         """<div class="tbl"><table>
+<thead><tr><th>Area</th><th>Distance to temple</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td>Kainchi road</td><td>Walking distance to a few minutes' drive</td><td>Early darshan; few rooms, they fill up first</td></tr>
+<tr><td>Bhowali</td><td>9 km</td><td>Budget and mid-range rooms; shuttle parking at the Sanatorium</td></tr>
+<tr><td>Bhimtal</td><td>About 20 km</td><td>Families; lakeside and quieter, on the way up from Kathgodam</td></tr>
+<tr><td>Nainital</td><td>17 km</td><td>Most choice at every price; lake and Mall Road, heavy weekend traffic</td></tr>
+</tbody></table></div>""",
+         """<div class="tbl"><table>
+<thead><tr><th>जगह</th><th>मंदिर से दूरी</th><th>किसके लिए अच्छी</th></tr></thead>
+<tbody>
+<tr><td>कैंची रोड</td><td>पैदल से लेकर कुछ मिनट की ड्राइव</td><td>सुबह जल्दी दर्शन; कमरे कम, सबसे पहले भरते हैं</td></tr>
+<tr><td>भवाली</td><td>9 किमी</td><td>किफ़ायती और मध्यम दाम के कमरे; सेनेटोरियम पर शटल पार्किंग</td></tr>
+<tr><td>भीमताल</td><td>लगभग 20 किमी</td><td>परिवार; झील किनारे और शांत, काठगोदाम से आते हुए रास्ते में</td></tr>
+<tr><td>नैनीताल</td><td>17 किमी</td><td>हर बजट में सबसे ज़्यादा विकल्प; झील और मॉल रोड, वीकेंड पर भारी ट्रैफ़िक</td></tr>
+</tbody></table></div>"""),
+        ("Kainchi road and Bhowali: closest to the temple", "कैंची रोड और भवाली: मंदिर के सबसे पास",
+         """<p>If early darshan matters most, stay as close as you can. The few hotels and homestays on the Kainchi road are walking distance or a few minutes' drive from the temple, but they are the first to fill up.</p>
+<p>Bhowali is the closest town, 9 km away, with budget and mid-range rooms and a fruit market. On busy weekends, police have parked cars coming via Gethia or Nainital at the Sanatorium in Bhowali, with a shuttle to the temple, so a room in Bhowali keeps you near that shuttle. See <a href="/kainchi-dham-parking-shuttle.html">parking and shuttle rules</a>.</p>""",
+         """<p>अगर सुबह जल्दी दर्शन सबसे ज़रूरी है, तो जितना पास हो सके उतना पास रुकें। कैंची रोड के कुछ होटल और होमस्टे मंदिर से पैदल या कुछ मिनट की ड्राइव पर हैं, पर सबसे पहले भरते हैं।</p>
+<p>भवाली सबसे नज़दीकी कस्बा है, 9 किमी दूर, जहाँ किफ़ायती और मध्यम दाम के कमरे और फल बाज़ार है। भीड़ वाले वीकेंड पर पुलिस ने गेठिया या नैनीताल से आने वाली गाड़ियों को भवाली के सेनेटोरियम में पार्क करवाया और आगे शटल चलाई, इसलिए भवाली में कमरा लेने से आप शटल के पास रहते हैं। देखें <a href="/kainchi-dham-parking-shuttle.html">पार्किंग और शटल के नियम</a>।</p>"""),
+        ("Bhimtal and Nainital: more space and more choice", "भीमताल और नैनीताल: ज़्यादा जगह और ज़्यादा विकल्प",
+         """<p>Bhimtal, about 20 km away, is lakeside and quieter than Nainital, and it sits on the way up from Kathgodam. It suits families who want a calm evening.</p>
+<p>Nainital, 17 km away, has the most rooms at every price, plus the lake and Mall Road. Expect heavy traffic on weekends, and leave early for darshan.</p>""",
+         """<p>भीमताल, लगभग 20 किमी दूर, झील किनारे है और नैनीताल से शांत है, और काठगोदाम से ऊपर आते हुए रास्ते में पड़ता है। शांत शाम चाहने वाले परिवारों के लिए ठीक है।</p>
+<p>नैनीताल, 17 किमी दूर, में हर बजट में सबसे ज़्यादा कमरे हैं, साथ में झील और मॉल रोड। वीकेंड पर भारी ट्रैफ़िक रहता है, इसलिए दर्शन के लिए जल्दी निकलें।</p>"""),
+        ("Booking tips", "बुकिंग के सुझाव",
+         """<ul>
+<li><b>Book before you leave home</b>, especially for weekends, public holidays and festival days.</li>
+<li><b>Expect higher weekend rates.</b> Weekend and festival prices run above weekday prices.</li>
+<li><b>Ask for the rate list.</b> Hotels, homestays, shops and eateries must now display their rates, and overcharging can be reported.</li>
+<li><b>Be careful with advance payments asked on messages.</b> Pay through a booking you trust. Darshan is free, and nobody can sell you a faster one.</li>
+<li><b>Plan your total cost</b> with our free <a href="/#planner">trip cost planner</a>.</li>
+</ul>""",
+         """<ul>
+<li><b>घर से निकलने से पहले बुकिंग करें</b>, खासकर वीकेंड, सार्वजनिक छुट्टियों और त्योहारों के लिए।</li>
+<li><b>वीकेंड पर दाम ज़्यादा।</b> वीकेंड और त्योहारों के दाम आम दिनों से ज़्यादा होते हैं।</li>
+<li><b>रेट लिस्ट दिखाने को कहें।</b> होटल, होमस्टे, दुकानों और ढाबों को अब अपने दाम लिखकर लगाने होंगे, और ज़्यादा पैसे लेने की शिकायत की जा सकती है।</li>
+<li><b>संदेश पर माँगे गए एडवांस भुगतान से सावधान रहें।</b> भरोसेमंद बुकिंग से ही भुगतान करें। दर्शन निःशुल्क है, और कोई भी तेज़ दर्शन नहीं बेच सकता।</li>
+<li>हमारे मुफ़्त <a href="/#planner">ट्रिप कॉस्ट प्लानर</a> से <b>पूरा खर्च जोड़ें</b>।</li>
+</ul>"""),
+    ],
+    faq=[
+        ("Can I stay inside the Kainchi Dham ashram?", "The ashram does not generally host the public overnight. Book a room in Bhowali, Bhimtal or Nainital.",
+         "क्या कैंची धाम आश्रम में रुक सकते हैं?", "आश्रम में आम तौर पर जनता के रात रुकने की व्यवस्था नहीं होती। भवाली, भीमताल या नैनीताल में कमरा बुक करें।"),
+        ("Which town is closest to Kainchi Dham?", "Bhowali, about 9 km away. A few hotels and homestays also sit on the Kainchi road itself.",
+         "कैंची धाम के सबसे पास कौन-सा कस्बा है?", "भवाली, लगभग 9 किमी दूर। कैंची रोड पर भी कुछ होटल और होमस्टे हैं।"),
+        ("How much does a room near Kainchi Dham cost?", "As a rough guide, a budget room is ₹1,500–2,500 a night, a comfortable hotel ₹2,500–5,000 and a premium resort ₹6,000 or more. Weekend and festival rates run higher.",
+         "कैंची धाम के पास कमरा कितने का मिलता है?", "मोटे तौर पर, किफ़ायती कमरा ₹1,500–2,500 प्रति रात, आरामदायक होटल ₹2,500–5,000 और प्रीमियम रिज़ॉर्ट ₹6,000 या ज़्यादा। वीकेंड और त्योहारों पर दाम ज़्यादा होते हैं।"),
+    ],
+    related=["kainchi-dham-parking-shuttle", "kainchi-dham-for-elderly-and-families", "nainital-kathgodam-to-kainchi-dham"],
+    sources=[
+        ("Business Today – rate lists and advance booking, 7 Oct 2026", "https://www.businesstoday.in/india/story/hanuman-ansh-impact-authorities-propose-mandatory-registration-crowd-control-system-as-kainchi-dham-sees-50000-devotees-560023-2026-10-07"),
+        ("Amar Ujala – weekend traffic plan, 16 Oct 2026", "https://www.amarujala.com/uttarakhand/nainital/police-plan-for-weekend-crowds-at-kainchi-dham-2026-10-16"),
+        ("District Nainital – Kainchi Dham", "https://nainital.nic.in/?p=22596"),
+    ],
+))
+
+# ---------------------------------------------------------------- ABOUT / CONTACT
+PAGES.append(dict(
+    slug="about-neem-karoli-trip",
+    title_hi="नीम करोली ट्रिप के बारे में और संपर्क | नीम करोली ट्रिप",
+    desc_hi="नीम करोली ट्रिप कैंची धाम की एक स्वतंत्र, हिंदी-अंग्रेज़ी गाइड है। हम जानकारी कैसे जाँचते हैं, साइट का खर्च कैसे चलता है, और हमसे कैसे संपर्क करें।",
+    updated=(("20 December 2026", "20 दिसंबर 2026"), "2026-12-20"),
+    title="About Neem Karoli Trip and Contact | Neem Karoli Trip",
+    desc="Neem Karoli Trip is an independent Hindi and English guide to Kainchi Dham. How we check facts, how the site is paid for, and how to contact us.",
+    h1=("About Neem Karoli Trip", "नीम करोली ट्रिप के बारे में"),
+    intro=("Neem Karoli Trip is an independent guide for devotees and families planning a visit to Kainchi Dham, the Neem Karoli Baba ashram near Bhowali in Uttarakhand. Neem Karoli Trip is run by Deepak Singh. Everything on the site is in Hindi and English, and we write it ourselves.",
+           "नीम करोली ट्रिप उत्तराखंड में भवाली के पास नीम करोली बाबा के आश्रम कैंची धाम की यात्रा प्लान करने वाले श्रद्धालुओं और परिवारों के लिए एक स्वतंत्र गाइड है। नीम करोली ट्रिप को दीपक सिंह चलाते हैं। साइट पर सब कुछ हिंदी और अंग्रेज़ी में है, और इसे हम खुद लिखते हैं।"),
+    quick=[
+        ("<b>Contact:</b> <a href=\"mailto:neemkarolitrip@gmail.com\">neemkarolitrip@gmail.com</a>",
+         "<b>संपर्क:</b> <a href=\"mailto:neemkarolitrip@gmail.com\">neemkarolitrip@gmail.com</a>"),
+        ("<b>Independent:</b> not connected with the temple trust or any government body.",
+         "<b>स्वतंत्र:</b> मंदिर ट्रस्ट या किसी सरकारी संस्था से कोई संबंध नहीं।"),
+        ("<b>Free to use:</b> we never sell darshan, puja or prasad, and we never ask visitors for money.",
+         "<b>मुफ़्त:</b> हम दर्शन, पूजा या प्रसाद नहीं बेचते, और श्रद्धालुओं से कभी पैसे नहीं माँगते।"),
+    ],
+    sections=[
+        ("What you will find here", "यहाँ क्या मिलेगा",
+         """<p>The latest temple and traffic rules with dated sources, a trip cost planner, route guides from Delhi, Kathgodam and Nainital, temple timings and etiquette, a guide for travelling with elderly parents, <a href="/where-to-stay-near-kainchi-dham.html">where to stay</a>, weather and emergency help, and <a href="/news.html">news and updates</a>. The temple photos and video on the site are our own.</p>""",
+         """<p>तारीख़ और स्रोत के साथ मंदिर और ट्रैफ़िक के ताज़ा नियम, ट्रिप कॉस्ट प्लानर, दिल्ली, काठगोदाम और नैनीताल से रास्ते की गाइड, मंदिर का समय और नियम, बुज़ुर्ग माता-पिता के साथ यात्रा की गाइड, <a href="/hi/where-to-stay-near-kainchi-dham.html">कहाँ ठहरें</a>, मौसम और आपातकालीन मदद, और <a href="/news.html">खबरें और अपडेट</a>। साइट पर मंदिर की फ़ोटो और वीडियो हमारे अपने हैं।</p>"""),
+        ("How we check facts", "हम जानकारी कैसे जाँचते हैं",
+         """<p>Every rule and news item links to its source, such as the district administration, the police or a newspaper, with the date we checked it. When we cannot confirm something, like wheelchair access, we say so plainly instead of guessing. For official notices, always check the <a href="https://shreekainchimandirtrust.org" target="_blank" rel="noopener">Shri Kainchi Hanuman Mandir &amp; Ashram Trust</a>.</p>""",
+         """<p>हर नियम और खबर के साथ उसका स्रोत जुड़ा है, जैसे ज़िला प्रशासन, पुलिस या अख़बार, और जाँच की तारीख़ लिखी है। जिस बात की पुष्टि हम नहीं कर पाते, जैसे व्हीलचेयर की सुविधा, वहाँ हम अंदाज़ा लगाने के बजाय साफ़ लिखते हैं। आधिकारिक सूचनाओं के लिए हमेशा <a href="https://shreekainchimandirtrust.org" target="_blank" rel="noopener">श्री कैंची हनुमान मंदिर एवं आश्रम ट्रस्ट</a> देखें।</p>"""),
+        ("How the site is paid for", "साइट का खर्च कैसे चलता है",
+         """<p>The guide is free. Some booking links on the site may earn us a small commission when you book, at no extra cost to you. This never changes what we write about the temple, the rules or where to stay.</p>""",
+         """<p>यह गाइड मुफ़्त है। साइट के कुछ बुकिंग लिंक से बुकिंग होने पर हमें आपके बिना किसी अतिरिक्त खर्च के छोटा कमीशन मिल सकता है। इससे मंदिर, नियमों या ठहरने की जगहों के बारे में हमारी जानकारी कभी नहीं बदलती।</p>"""),
+        ("Contact us", "संपर्क करें",
+         """<p>Email us at <a href="mailto:neemkarolitrip@gmail.com">neemkarolitrip@gmail.com</a> with a question, a correction or a trip you want help planning. You can also use the <a href="/#enquiry">enquiry form</a> on the home page, or follow us on <a href="https://whatsapp.com/channel/0029VbDgY4nIiRoyCXgAjm0I" target="_blank" rel="noopener">WhatsApp</a>, <a href="https://www.instagram.com/neemkarolitrip/" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.youtube.com/@NeemKaroliTrip" target="_blank" rel="noopener">YouTube</a> for weekly updates.</p>""",
+         """<p>कोई सवाल, सुधार या यात्रा प्लान करने में मदद के लिए हमें <a href="mailto:neemkarolitrip@gmail.com">neemkarolitrip@gmail.com</a> पर ईमेल करें। आप होम पेज का <a href="/#enquiry">पूछताछ फ़ॉर्म</a> भी भर सकते हैं, या हर हफ़्ते के अपडेट के लिए हमें <a href="https://whatsapp.com/channel/0029VbDgY4nIiRoyCXgAjm0I" target="_blank" rel="noopener">WhatsApp</a>, <a href="https://www.instagram.com/neemkarolitrip/" target="_blank" rel="noopener">Instagram</a> और <a href="https://www.youtube.com/@NeemKaroliTrip" target="_blank" rel="noopener">YouTube</a> पर फ़ॉलो करें।</p>"""),
+    ],
+    faq=[
+        ("Is this the official Kainchi Dham website?", "No. Neem Karoli Trip is an independent guide. For official notices, see the Shri Kainchi Hanuman Mandir & Ashram Trust.",
+         "क्या यह कैंची धाम की आधिकारिक वेबसाइट है?", "नहीं। नीम करोली ट्रिप एक स्वतंत्र गाइड है। आधिकारिक सूचनाओं के लिए श्री कैंची हनुमान मंदिर एवं आश्रम ट्रस्ट देखें।"),
+        ("Do you charge for darshan or bookings?", "No. Darshan is free, and we never sell darshan, puja or prasad or ask visitors for money.",
+         "क्या आप दर्शन या बुकिंग के पैसे लेते हैं?", "नहीं। दर्शन निःशुल्क है, और हम दर्शन, पूजा या प्रसाद नहीं बेचते और श्रद्धालुओं से कभी पैसे नहीं माँगते।"),
+        ("How can I report a mistake?", "Email neemkarolitrip@gmail.com with the page and what needs fixing. We check it against the source and update the page.",
+         "कोई गलती दिखे तो कैसे बताएँ?", "पेज का नाम और क्या ठीक करना है, यह neemkarolitrip@gmail.com पर ईमेल करें। हम स्रोत से मिलाकर पेज अपडेट करेंगे।"),
+    ],
+    related=["where-to-stay-near-kainchi-dham", "kainchi-dham-timings", "delhi-to-kainchi-dham"],
+    sources=[
+        ("Shri Kainchi Hanuman Mandir & Ashram Trust", "https://shreekainchimandirtrust.org"),
+        ("District Nainital – Kainchi Dham", "https://nainital.nic.in/?p=22596"),
     ],
 ))
